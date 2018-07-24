@@ -7,3 +7,5 @@ Welcome to the GK-Equinox-Code wiki!
 [Auto Procedures Simulator](https://github.com/garykaufman/GK-Equinox-Code/wiki/gk_autoprocs.jcl)
 
 [Auto Task Procedure](https://github.com/garykaufman/GK-Equinox-Code/wiki/gk_autotask.jcl)
+
+[GKModel.jcl](https://github.com/garykaufman/GK-Equinox-Code/wiki/gkmodel.jcl)
