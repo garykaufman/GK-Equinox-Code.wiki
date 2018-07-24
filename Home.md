@@ -5,3 +5,5 @@ Welcome to the GK-Equinox-Code wiki!
 [2:30pm Processes Simulator Code](https://github.com/garykaufman/GK-Equinox-Code/wiki/GK_Allcoms2.jcl)
 
 [Auto Procedures Simulator](https://github.com/garykaufman/GK-Equinox-Code/wiki/gk_autoprocs.jcl)
+
+[Auto Task Procedure](https://github.com/garykaufman/GK-Equinox-Code/wiki/gk_autotask.jcl)
