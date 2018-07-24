@@ -9,3 +9,5 @@ Welcome to the GK-Equinox-Code wiki!
 [Auto Task Procedure](https://github.com/garykaufman/GK-Equinox-Code/wiki/gk_autotask.jcl)
 
 [GKModel.jcl](https://github.com/garykaufman/GK-Equinox-Code/wiki/gkmodel.jcl)
+
+[GKModel1.jcl](https://github.com/garykaufman/GK-Equinox-Code/wiki/gkmodel1.jcl)
