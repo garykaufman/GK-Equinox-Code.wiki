@@ -11,3 +11,5 @@ Welcome to the GK-Equinox-Code wiki!
 [GKModel.jcl](https://github.com/garykaufman/GK-Equinox-Code/wiki/gkmodel.jcl)
 
 [GKModel1.jcl](https://github.com/garykaufman/GK-Equinox-Code/wiki/gkmodel1.jcl)
+
+[GKModel2.jcl](https://github.com/garykaufman/GK-Equinox-Code/wiki/gkmodel2.jcl)
